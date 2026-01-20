@@ -1,0 +1,20 @@
+add_executable(
+        image_processor
+        image_processor.cpp
+        handlers/image.cpp
+        filters/filter.cpp
+        filters/samples/edge_detection.cpp
+        filters/samples/gaussian_blur.cpp
+        filters/filter_factory.h
+        filters/samples/sharpening.h
+        filters/samples/crop.h
+        filters/samples/crop.cpp
+        filters/samples/crystallize.h
+        handlers/bmp_manager.cpp
+        filters/filter_factory.cpp
+        filters/samples/crystallize.cpp
+        filters/samples/grayscale.cpp
+        filters/samples/negative.cpp
+        filters/samples/sharpening.cpp
+        handlers/img_processor_controller.cpp
+)
